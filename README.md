@@ -2,6 +2,9 @@
 
 An Android app that solves your cube. Point the camera at it, and Cube Solver reads the stickers, works out a solution and walks you through the moves one at a time. It runs fully offline.
 
+![Cube Solver home screen](screenshot.png)
+*The home screen: pick your puzzle and size, then Solve, Timer, Learn or Library.*
+
 ## Puzzles
 
 - 2×2
@@ -17,6 +20,12 @@ An Android app that solves your cube. Point the camera at it, and Cube Solver re
 - **Step-by-step playback.** Play, pause, step forward and back, and change the speed. Each step shows the move and how far through the solution you are.
 - **Scrambles, a timer, daily challenges and beginner lessons**, plus a daily reminder you can switch on.
 - **Fully offline.** No account, no tracking, no network calls. Saved solutions, statistics, streak and settings stay on the device.
+
+![A solution played back step by step](solve.png)
+*A 3×3 solved in 21 moves, one step at a time, with every move explained.*
+
+![Learn to solve](learn.png)
+*The beginner method, with each algorithm ready to watch on the cube.*
 
 ## Android app
 
